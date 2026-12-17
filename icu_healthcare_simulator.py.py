@@ -155,7 +155,3 @@ st.markdown(
     """,
     unsafe_allow_html=True
 )
-streamlit
-numpy
-pandas
-matplotlib
